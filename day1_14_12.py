@@ -1,6 +1,6 @@
-1 to 8 topics coverd by solving this problem
+#1 to 8 topics coverd by solving this problem
 
-1. Prime Number
+#1. Prime Number
 
 num = int(input("Enter a number: "))
 
@@ -16,8 +16,8 @@ if count == 2:
 else:
     print("Not Prime")
 
--------------------------------------------------------------------
-2. Reverse a String Using While Loop
+#-------------------------------------------------------------------
+#2. Reverse a String Using While Loop
   
 a = "python"
 b = ""
@@ -28,8 +28,8 @@ while i >= 0:
     i -= 1
 
 print(b)
----------------------------------------------------------------
-3. Anagram Checker
+#---------------------------------------------------------------
+#3. Anagram Checker
 
 a = "aabb"
 b = "bbaa"
@@ -47,8 +47,8 @@ else:
         print("Anagram")
     else:
         print("Not Anagram")
----------------------------------------------------------------
-4. Second Most Frequent Character
+#---------------------------------------------------------------
+#4. Second Most Frequent Character
 a = "aabbbccccd"
 b = {}
 
@@ -77,8 +77,8 @@ for i, j in b.items():
         second_char = i
 
 print(second_char, "=", second)
-----------------------------------------------------------------
-5. Sorting Without sort()
+#----------------------------------------------------------------
+#5. Sorting Without sort()
 a = [50, 10, 40, 20, 30]
 
 for i in range(len(a)):
@@ -88,8 +88,8 @@ for i in range(len(a)):
             a[i], a[j] = a[j], a[i]
 
 print(a)
-----------------------------------------------------------------
-6. Find All Pairs With a Given Sum
+#----------------------------------------------------------------
+#6. Find All Pairs With a Given Sum
 
 a = "aabbbccccdddde"
 b = {}
@@ -117,8 +117,8 @@ for i, j in b.items():
 for i, j in b.items():
     if j == second:
         print(i, "=", j)
---------------------------------------------------------------
-7. Find All Pairs With a Given Sum
+#--------------------------------------------------------------
+#7. Find All Pairs With a Given Sum
 
 a = [2, 4, 3, 5, 7, 8, 1, 9]
 target = 10

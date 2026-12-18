@@ -1,5 +1,5 @@
 
- 1. Extract Even and Odd Numbers
+# 1. Extract Even and Odd Numbers
 
 a = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
@@ -9,10 +9,10 @@ odd = [i for i in a if i % 2 != 0]
 print("Even:", even)
 print("Odd:", odd)
 
------------------------------------------------------------
+#-----------------------------------------------------------
 
 
-2. Character Frequency Using Dictionary Comprehension
+#2. Character Frequency Using Dictionary Comprehension
 
 a = "aabbbccccdd"
 
@@ -21,9 +21,9 @@ b = {i: a.count(i) for i in set(a)}
 print(b)
 
 
------------------------------------------------------------
+#-----------------------------------------------------------
 
- 3. Remove Duplicates and Find Second Largest
+# 3. Remove Duplicates and Find Second Largest
 
 a = [10, 20, 30, 40, 50, 50, 30, 20]
 
@@ -34,10 +34,10 @@ if len(b) >= 2:
 else:
     print("Second Largest Does Not Exist")
 
------------------------------------------------------------
+#-----------------------------------------------------------
 
 
- 4. Flatten a Nested List
+ #4. Flatten a Nested List
 
 a = [[1, 2], [3, 4], [5, 6], [7, 8]]
 
@@ -46,7 +46,7 @@ b = [j for i in a for j in i]
 print("Flattened List:", b)
 
 
-------------------------------------------------------------
+#------------------------------------------------------------
 
 # 5. Group Words Based on Their Length
 
@@ -59,7 +59,7 @@ b = {
 
 print(b)
 
- 6. Calculator With Multiple Exception Handling
+# 6. Calculator With Multiple Exception Handling
 
 try:
     a = int(input("Enter first number: "))
@@ -80,9 +80,9 @@ finally:
     print("Calculator Completed")
 
 
-------------------------------------------------------------
+#------------------------------------------------------------
 
- 7. List Index Validation
+ #7. List Index Validation
 
 a = [10, 20, 30, 40, 50]
 
@@ -96,9 +96,9 @@ except ValueError:
 except IndexError:
     print("Index does not exist")
 
------------------------------------------------------------
+#-----------------------------------------------------------
 
-8. Positive Number Validation Using Raise
+#8. Positive Number Validation Using Raise
 
 try:
     num = int(input("Enter a number: "))
@@ -111,9 +111,9 @@ try:
 except ValueError as e:
     print("Error:", e)
 
-------------------------------------------------------------
+#------------------------------------------------------------
 
-9. File Handling With Exception Handling
+#9. File Handling With Exception Handling
 
 try:
     with open("data.txt", "r") as file:
@@ -126,9 +126,9 @@ except FileNotFoundError:
 except PermissionError:
     print("Permission denied")
 
------------------------------------------------------------
+#-----------------------------------------------------------
 
- 10. Bank Withdrawal Using Custom Exception
+# 10. Bank Withdrawal Using Custom Exception
 
 class InsufficientBalance(Exception):
     pass
@@ -157,7 +157,7 @@ except InsufficientBalance as e:
     print("Error:", e)
 
 
- 11. Execute Function Before and After
+# 11. Execute Function Before and After
 
 def decorator(func):
 
@@ -179,9 +179,9 @@ def display():
 display()
 
 
- ------------------------------------------------------------
+# ------------------------------------------------------------
 
- 12. Decorator With Arguments and Return Value
+# 12. Decorator With Arguments and Return Value
 
 def decorator(func):
 

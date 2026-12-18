@@ -1,4 +1,4 @@
-#Merge dictionaries
+#Merge dictionaries Merge two dictionaries. If a key occurs in both, add their values.
 
 a = {"a": 10, "b": 23}
 b = {"a": 5, "c": 23}
