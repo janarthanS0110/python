@@ -1,0 +1,18 @@
+#Find the K Most Frequent Elements
+nums = [1, 1, 1, 2, 2, 3, 3, 3, 3, 4]
+data = {}
+
+k = int(input("Enter k value: "))
+
+for i in nums:
+    data[i] = data.get(i, 0) + 1
+
+y = dict(sorted(data.items(), key=lambda x: x[1], reverse=True))
+
+result = []
+
+for index, (i, j) in enumerate(y.items()):
+    if index < k:
+        result.append(i)
+
+print(result)
