@@ -16,3 +16,27 @@ for index, (i, j) in enumerate(y.items()):
         result.append(i)
 
 print(result)
+
+#----------------------------------------------------------
+
+s = "abcabcbb"
+
+substring = ""
+left = 0
+maximum = 0
+result = ""
+
+for right in range(len(s)):
+
+    while s[right] in substring:
+        substring = substring[1:]
+        left += 1
+
+    substring += s[right]
+
+    if len(substring) > maximum:
+        maximum = len(substring)
+        result = substring
+
+print(result)
+print("Length:", maximum)
