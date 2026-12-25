@@ -17,7 +17,7 @@ s = "eceba"
 k=2
 sub=""
 length=0
-result=""
+result="" 
 left=0
 for right in range(len(s)):
     sub+=s[right]
@@ -29,3 +29,17 @@ for right in range(len(s)):
         result=sub
 print(length)
 print(result)
+#--------------------------------------------
+a = [1, 3, -1, -3, 5, 3, 6, 7]
+k = 3
+x = []
+y = []
+
+for right in range(len(a)):
+    x.append(a[right])
+
+    if len(x) == k:
+        y.append(max(x))
+        x.remove(x[0])
+
+print(y)
