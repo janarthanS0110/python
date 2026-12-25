@@ -12,3 +12,20 @@ for right in range(len(nums)):
         left+=1
 print(maxi)
         
+#------------------------------------------
+s = "eceba"
+k=2
+sub=""
+length=0
+result=""
+left=0
+for right in range(len(s)):
+    sub+=s[right]
+    while len(set(sub)) > 2:
+        sub=sub[1:]
+        left+=1
+    if len(sub)>length:
+        length=len(sub)
+        result=sub
+print(length)
+print(result)
