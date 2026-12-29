@@ -41,5 +41,19 @@ for r in a:
         s=s-a1[0]
         a1.pop(0)       
 print(mx)
+#---------------------------------------------
+#Subarrays with exactly K distinct integers k =2
+a = [1,2,1,2,3,1]
+k = 2
+count = 0
+for i in range(len(a)):
+    a1 = []
+
+    for j in range(i,len(a)):
+        a1.append(a[j])
+
+        if len(set(a1)) == k:
+            count += 1
+print(count)
+            
         
-    
