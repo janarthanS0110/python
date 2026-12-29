@@ -23,3 +23,23 @@ for i in s2:
             count -= 1
 else:
     print(False)
+
+
+#--------------------------------------------------------
+#higest value in sub array k = 2
+
+a=[1,2,1,2,3]
+k=2
+s=0
+mx=0
+a1=[]
+for r in a:
+    s+=r
+    a1.append(r)
+    if len(a1)==k:
+        mx=max(mx,s)
+        s=s-a1[0]
+        a1.pop(0)       
+print(mx)
+        
+    
